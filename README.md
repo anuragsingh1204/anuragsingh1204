@@ -5,6 +5,12 @@
   <img src="https://img.shields.io/github/followers/anuragsingh1204?label=Followers&style=flat" alt="Followers" />
 </p>
 
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="GitHub Streak" />
+  </a>
+</p>
+
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
