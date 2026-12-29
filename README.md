@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋, I'm Anurag Singh</h1>
+<h1 align="center">Hey👋, I'm Anurag Singh</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=anuragsingh1204&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
